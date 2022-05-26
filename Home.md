@@ -1,3 +1,4 @@
 * [[HSVSlider]]
 * [[FPSDisplayUI]]
 * [[VersionDisplayUI]]
+* [[DeviceInfoDisplayUI]]
